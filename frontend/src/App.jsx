@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import Players from "./components/Players";
 
 const menuItems = [
   { icon: "▦", name: "Dashboard" },
@@ -94,6 +95,8 @@ function App() {
            </header>
 
             <section className="dashboard">
+              {activeMenu === "Dashboard" ? (
+                <>
                <div className="welcome-section">
                  <div>
                    <span className="eyebrow">CENTRO DE ANÁLISIS</span>
@@ -264,6 +267,15 @@ function App() {
                  <footer className="footer">
                   ScoutVision © 2026  · Football Intelligence Plataform 
                  </footer>
+                    </>
+              ) : activeMenu === "Jugadores" ? (
+                <Players />
+              ) : (
+                <div className="panel">
+                  <h2>{activeMenu}</h2>
+                  <p>Esta sección estará disponible próximamente.</p>
+                </div>
+              )}
             </section>
         </main>
      </div>

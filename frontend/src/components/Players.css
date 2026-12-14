@@ -1,0 +1,140 @@
+.players-page {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.players-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.players-heading h1 {
+    font-size: 29px;
+    margin: 9px 0;
+}
+
+.players-heading p {
+    color: #8495a8;
+    font-size: 12px;
+}
+
+.players-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.players-summary .stat-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: #9babbc;
+    font-size: 11px;
+}
+
+.players-summary .stat-card h2 {
+    margin: 0;
+}
+
+.players-toolbar {
+    display: flex;
+    gap: 12px;
+}
+
+.players-toolbar input,
+.players-toolbar select,
+.players-form input,
+.players-form select {
+    background: #111e2c;
+    border: 1px solid #253345;
+    border-radius: 7px;
+    padding: 12px;
+    color: #e8edf3;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.players-toolbar input {
+    flex: 1;
+}
+
+.players-toolbar input:focus,
+.players-toolbar select:focus,
+.players-form input:focus,
+.players-form select:focus {
+    border-color: #20a875;
+}
+
+.players-form {
+    background: #111e2c;
+    border: 1px solid #253345;
+    border-radius: 11px;
+    padding: 22px;
+}
+
+.player-form h3 {
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.cancel-button {
+    background: #273749;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 17px;
+    font-size: 12px;
+}
+
+.player-name-text {
+    color: #e8edf3;
+}
+
+.empty-players {
+    text-align: center;
+    padding: 25px;
+    color: #8495a8;
+    font-size: 12px;
+}
+
+@media (max-width: 900px) {
+    .players-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .players-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .players-toolbar {
+        flex-direction: column;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
